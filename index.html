@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Menú Onion</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <button class="scroll-top-btn" id="scrollTopBtn">
+                <i class="fas fa-chevron-up"></i>
+            </button>
+
+            <header class="header">
+                <div class="logo-container">
+                    <img
+                        src="./images/logo.webp"
+                        alt="Onion Restaurant Logo"
+                        class="logo-image"
+                        id="logoHome"
+                    />
+                </div>
+                <p>"Sabores que te hacen llorar de felicidad"</p>
+
+                <div class="contact-links">
+                    <a
+                        href="https://wa.me/3547123456"
+                        class="contact-link"
+                        target="_blank"
+                    >
+                        <i class="fab fa-whatsapp"></i>
+                        <span>3547 123-456</span>
+                    </a>
+                    <a
+                        href="https://instagram.com/onion.food_"
+                        class="contact-link"
+                        target="_blank"
+                    >
+                        <i class="fab fa-instagram"></i>
+                        <span>@onion.food_</span>
+                    </a>
+                </div>
+            </header>
+
+            <section id="categorias" class="content-section active">
+                <div class="menu-container">
+                    <div class="menu-card reverse" data-category="bebidas">
+                        <div class="item-number">00</div>
+                        <div
+                            class="image"
+                            style="
+                                background-image: url('./images/bebida.webp');
+                            "
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">BEBIDAS</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="entradas">
+                        <div class="item-number">01</div>
+                        <div
+                            class="image"
+                            style="
+                                background-image: url('./images/entrada.webp');
+                            "
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">ENTRADAS</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card reverse" data-category="carnes">
+                        <div class="item-number">02</div>
+                        <div
+                            class="image"
+                            style="background-image: url('./images/carne.webp')"
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">CARNES</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="milanesas">
+                        <div class="item-number">03</div>
+                        <div
+                            class="image"
+                            style="background-image: url('./images/mila.webp')"
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">MILANESAS</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card reverse" data-category="guarniciones">
+                        <div class="item-number">04</div>
+                        <div
+                            class="image"
+                            style="background-image: url('./images/papas.webp')"
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">GUARNICIONES</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="ensaladas">
+                        <div class="item-number">05</div>
+                        <div
+                            class="image"
+                            style="background-image: url('./images/cesar.webp')"
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">ENSALADAS</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card reverse" data-category="pastas">
+                        <div class="item-number">06</div>
+                        <div
+                            class="image"
+                            style="
+                                background-image: url('./images/noquis.webp');
+                            "
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">PASTAS</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="tablas">
+                        <div class="item-number">07</div>
+                        <div
+                            class="image"
+                            style="background-image: url('./images/tabla.webp')"
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">TABLAS</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card reverse" data-category="wraps">
+                        <div class="item-number">08</div>
+                        <div
+                            class="image"
+                            style="background-image: url('./images/wraps.webp')"
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">WRAPS</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="pizzas">
+                        <div class="item-number">09</div>
+                        <div
+                            class="image"
+                            style="background-image: url('./images/pizza.webp')"
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">PIZZAS</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card reverse" data-category="burgers">
+                        <div class="item-number">10</div>
+                        <div
+                            class="image"
+                            style="
+                                background-image: url('./images/burger.webp');
+                            "
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">BURGERS</div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card" data-category="lomos">
+                        <div class="item-number">11</div>
+                        <div
+                            class="image"
+                            style="background-image: url('./images/lomo.webp')"
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">LOMOS</div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="menu-card reverse"
+                        data-category="sandwich-mila"
+                    >
+                        <div class="item-number">12</div>
+                        <div
+                            class="image"
+                            style="
+                                background-image: url('./images/sand_mila.webp');
+                            "
+                        ></div>
+                        <div class="title-container">
+                            <div class="title">SÁNDWICH DE MILA</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="items-categoria" class="content-section">
+                <div class="menu-items-container">
+                    <button class="back-btn" id="backToCategories">
+                        <i class="fas fa-arrow-left"></i> Volver a Categorías
+                    </button>
+
+                    <h2 class="category-title" id="categoryTitle">ENTRADAS</h2>
+
+                    <div class="menu-items-list" id="menuItemsList"></div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="logo">ONION</div>
+                <div class="footer-info">
+                    <p>
+                        <strong>🕒 Horarios:</strong> Mar-Vie 11-15 hs | Mar-Dom
+                        desde 19 hs
+                    </p>
+                    <p><strong>📞 Reservas:</strong> 3547 65-2599</p>
+                    <p>
+                        <strong>📍 Ubicación:</strong> Ruta 5 km 34, Anisacate,
+                        Córdoba
+                    </p>
+                </div>
+                <p>© 2025 Bonfigli María Emilia.</p>
+            </footer>
+        </div>
+
+        <script>
+            const menuItems = {
+                bebidas: [
+                    {
+                        name: 'Gaseosas Linea Coca Cola',
+                        price: '$1.500',
+                        description: 'Coca Cola, Sprite, Fanta, Aquarius',
+                    },
+                    {
+                        name: 'Agua Mineral',
+                        price: '$1.200',
+                        description: 'Agua mineral sin gas (500ml)',
+                    },
+                    {
+                        name: 'Agua Saborizada',
+                        price: '$1.300',
+                        description: 'Naranja, pomelo o manzana (500ml)',
+                    },
+                    {
+                        name: 'Cerveza Artesanal IPA',
+                        price: '$2.800',
+                        description: 'Cerveza artesanal IPA (500ml)',
+                    },
+                    {
+                        name: 'Cerveza Artesanal Honey',
+                        price: '$2.800',
+                        description: 'Cerveza artesanal con miel (500ml)',
+                    },
+                    {
+                        name: 'Fernet con Coca',
+                        price: '$2.500',
+                        description: 'Fernet Branca con Coca Cola',
+                    },
+                    {
+                        name: 'Gin Tonic',
+                        price: '$3.200',
+                        description: 'Gin, agua tónica, rodaja de limón',
+                    },
+                    {
+                        name: 'Aperol Spritz',
+                        price: '$2.900',
+                        description: 'Aperol, prosecco, soda y naranja',
+                    },
+                    {
+                        name: 'Vino Tinto Malbec',
+                        price: '$3.500 (copa)',
+                        description:
+                            'Vino tinto Malbec de Mendoza (copa 250ml)',
+                    },
+                    {
+                        name: 'Vino Blanco Torrontés',
+                        price: '$3.200 (copa)',
+                        description: 'Vino blanco Torrontés (copa 250ml)',
+                    },
+                    {
+                        name: 'Limonada de Hierbas',
+                        price: '$2.000',
+                        description: 'Limonada casera con menta y jengibre',
+                    },
+                    {
+                        name: 'Jugo de Naranja Natural',
+                        price: '$1.800',
+                        description: 'Jugo de naranja exprimido (300ml)',
+                    },
+                ],
+                entradas: [
+                    {
+                        name: 'Bruschettas Variadas',
+                        price: '$2.500',
+                        description:
+                            'Pan tostado con tomate, albahaca y aceite de oliva',
+                    },
+                    {
+                        name: 'Empanadas de Carne',
+                        price: '$800 c/u',
+                        description:
+                            'Empanadas caseras horneadas con carne cortada a cuchillo',
+                    },
+                    {
+                        name: 'Bastones de Muzzarella',
+                        price: '$3.200',
+                        description: 'Con salsa barbacoa y mayonesa de ajo',
+                    },
+                    {
+                        name: 'Papas Bravas',
+                        price: '$2.800',
+                        description: 'Papas fritas con salsa brava y alioli',
+                    },
+                    {
+                        name: 'Chorizo a la Pomarola',
+                        price: '$3.500',
+                        description:
+                            'Chorizo criollo con salsa de tomate casera',
+                    },
+                ],
+                carnes: [
+                    {
+                        name: 'Bife de Chorizo',
+                        price: '$6.500',
+                        description: '400gr con guarnición a elección',
+                    },
+                    {
+                        name: 'Lomo al Champignon',
+                        price: '$7.200',
+                        description:
+                            'Con salsa de champiñones y papas rústicas',
+                    },
+                    {
+                        name: 'Costillas BBQ',
+                        price: '$5.800',
+                        description:
+                            'Costillas de cerdo con salsa barbacoa casera',
+                    },
+                    {
+                        name: 'Pechuga de Pollo Grillada',
+                        price: '$4.500',
+                        description: 'Con verduras salteadas y puré',
+                    },
+                    {
+                        name: 'Matambre a la Pizza',
+                        price: '$5.200',
+                        description: 'Con salsa de tomate, jamón y queso',
+                    },
+                ],
+                milanesas: [
+                    {
+                        name: 'Milanesa Napolitana',
+                        price: '$4.500',
+                        description: 'Con jamón, queso y salsa de tomate',
+                    },
+                    {
+                        name: 'Milanesa a la Suiza',
+                        price: '$4.800',
+                        description: 'Con salsa blanca y champiñones',
+                    },
+                    {
+                        name: 'Milanesa con Fritas',
+                        price: '$4.200',
+                        description: 'Acompañada de papas fritas',
+                    },
+                    {
+                        name: 'Milanesa de Pollo',
+                        price: '$4.000',
+                        description: 'Con ensalada mixta',
+                    },
+                    {
+                        name: 'Milanesa a la Fugazzeta',
+                        price: '$4.600',
+                        description: 'Con cebolla, jamón y queso',
+                    },
+                ],
+                guarniciones: [
+                    {
+                        name: 'Papas Fritas',
+                        price: '$1.800',
+                        description: 'Papas cortadas a mano',
+                    },
+                    {
+                        name: 'Puré de Papas',
+                        price: '$1.600',
+                        description: 'Cremoso y con manteca',
+                    },
+                    {
+                        name: 'Ensalada Mixta',
+                        price: '$2.000',
+                        description: 'Lechuga, tomate, cebolla y zanahoria',
+                    },
+                    {
+                        name: 'Papas Rústicas',
+                        price: '$2.100',
+                        description: 'Con romero y ajo',
+                    },
+                    {
+                        name: 'Verduras Grilladas',
+                        price: '$2.300',
+                        description: 'Zucchini, berenjena y morrón',
+                    },
+                ],
+                ensaladas: [
+                    {
+                        name: 'Ensalada César',
+                        price: '$3.200',
+                        description:
+                            'Con pollo grillado, croutons y aderezo césar',
+                    },
+                    {
+                        name: 'Ensalada de Rúcula',
+                        price: '$2.800',
+                        description:
+                            'Con parmesano, tomates cherry y vinagreta',
+                    },
+                    {
+                        name: 'Ensalada Capresse',
+                        price: '$3.000',
+                        description: 'Tomate, mozzarella y albahaca',
+                    },
+                    {
+                        name: 'Ensalada de Quinoa',
+                        price: '$3.500',
+                        description: 'Con vegetales frescos y aderezo de limón',
+                    },
+                    {
+                        name: 'Ensalada de la Casa',
+                        price: '$2.500',
+                        description: 'Mix de hojas verdes con nueces y pasas',
+                    },
+                ],
+                pastas: [
+                    {
+                        name: 'Ñoquis de Papa',
+                        price: '$3.800',
+                        description: 'Con salsa filetto o bolognesa',
+                    },
+                    {
+                        name: 'Ravioles de Ricotta',
+                        price: '$4.200',
+                        description: 'Con salsa mixta o manteca y salvia',
+                    },
+                    {
+                        name: 'Fettuccine al Pesto',
+                        price: '$4.000',
+                        description: 'Con pesto de albahaca y nueces',
+                    },
+                    {
+                        name: 'Sorrentinos de Jamón y Queso',
+                        price: '$4.300',
+                        description: 'Con salsa rosa o cuatro quesos',
+                    },
+                    {
+                        name: 'Spaghetti Carbonara',
+                        price: '$3.900',
+                        description: 'Con panceta, huevo y parmesano',
+                    },
+                ],
+                tablas: [
+                    {
+                        name: 'Tabla para 2',
+                        price: '$5.500',
+                        description: 'Fiambres, quesos y aceitunas',
+                    },
+                    {
+                        name: 'Tabla para 4',
+                        price: '$9.800',
+                        description: 'Amplia selección de fiambres y quesos',
+                    },
+                    {
+                        name: 'Tabla Picada',
+                        price: '$6.200',
+                        description: 'Con salame, jamón crudo, queso y pan',
+                    },
+                    {
+                        name: 'Tabla Veggie',
+                        price: '$4.800',
+                        description: 'Quesos, frutos secos y encurtidos',
+                    },
+                    {
+                        name: 'Tabla de Mar',
+                        price: '$7.500',
+                        description: 'Salmón ahumado, camarones y mejillones',
+                    },
+                ],
+                wraps: [
+                    {
+                        name: 'Wrap de Pollo',
+                        price: '$3.500',
+                        description: 'Con lechuga, tomate y salsa especial',
+                    },
+                    {
+                        name: 'Wrap Veggie',
+                        price: '$3.200',
+                        description: 'Con verduras grilladas y queso',
+                    },
+                    {
+                        name: 'Wrap de Carne',
+                        price: '$3.800',
+                        description:
+                            'Con carne, cebolla caramelizada y salsa BBQ',
+                    },
+                    {
+                        name: 'Wrap César',
+                        price: '$3.600',
+                        description: 'Con pollo, lechuga y aderezo césar',
+                    },
+                    {
+                        name: 'Wrap de Atún',
+                        price: '$3.400',
+                        description: 'Con atún, mayonesa y vegetales',
+                    },
+                ],
+                pizzas: [
+                    {
+                        name: 'Pizza Margarita',
+                        price: '$3.800',
+                        description: 'Muzzarella, tomate y albahaca',
+                    },
+                    {
+                        name: 'Pizza Especial',
+                        price: '$4.200',
+                        description: 'Jamón, morrones y huevo',
+                    },
+                    {
+                        name: 'Pizza Fugazzeta',
+                        price: '$4.000',
+                        description: 'Cebolla y queso',
+                    },
+                    {
+                        name: 'Pizza de Rúcula',
+                        price: '$4.500',
+                        description: 'Con rúcula, jamón crudo y parmesano',
+                    },
+                    {
+                        name: 'Pizza Cuatro Quesos',
+                        price: '$4.300',
+                        description:
+                            'Mozzarella, roquefort, parmesano y provolone',
+                    },
+                ],
+                burgers: [
+                    {
+                        name: 'Opciones a elección',
+                        price: 'Desde $10.000',
+                        description:
+                            'Estas opciones se pueden aplicar a cualquier hamburguesa del menú.',
+                        options: [
+                            {
+                                text: 'Podés elegir carne vacuna, pollo o versión veggie.',
+                                icon: 'fa-leaf',
+                            },
+                        ],
+                        priceBreakdown: [
+                            { size: 'Simple (1 burger)', price: '$10.000' },
+                            { size: 'Doble (2 burgers)', price: '$13.000' },
+                            { size: 'Triple (3 burgers)', price: '$16.000' },
+                        ],
+                    },
+                    {
+                        name: 'Clásica Onion',
+                        price: '$3.900',
+                        description:
+                            'Doble carne, queso cheddar, bacon y cebolla caramelizada',
+                    },
+                    {
+                        name: 'BBQ Burger',
+                        price: '$4.200',
+                        description: 'Con salsa barbacoa y aros de cebolla',
+                    },
+                    {
+                        name: 'Cheese Burger',
+                        price: '$3.700',
+                        description: 'Doble queso, tomate y lechuga',
+                    },
+                    {
+                        name: 'Veggie Burger',
+                        price: '$3.500',
+                        description: 'Hamburguesa de lentejas con vegetales',
+                    },
+                    {
+                        name: 'Mega Burger',
+                        price: '$4.800',
+                        description: 'Triple carne con todos los adicionales',
+                    },
+                ],
+                lomos: [
+                    {
+                        name: 'Lomo Completo',
+                        price: '$4.500',
+                        description:
+                            'Con jamón, queso, huevo, lechuga y tomate',
+                    },
+                    {
+                        name: 'Lomo con Roquefort',
+                        price: '$4.800',
+                        description: 'Con salsa de roquefort y panceta',
+                    },
+                    {
+                        name: 'Lomo a la Pomarola',
+                        price: '$4.300',
+                        description: 'Con salsa de tomate casera y queso',
+                    },
+                    {
+                        name: 'Lomo Veggie',
+                        price: '$4.000',
+                        description: 'Con vegetales grillados y queso',
+                    },
+                    {
+                        name: 'Lomo BBQ',
+                        price: '$4.600',
+                        description: 'Con salsa barbacoa y cebolla crispy',
+                    },
+                ],
+                'sandwich-mila': [
+                    {
+                        name: 'Agregados a elección',
+                        price: 'Desde $2.500',
+                        description:
+                            'Los agregados opcionales pueden aplicarse a cualquier sándwich de milanesa del menú.',
+                        addOns: [
+                            {
+                                name: 'Salsa cheddar + panceta + cebolla de verdeo',
+                                price: '$3.500',
+                            },
+                            { name: 'Salsa criminal', price: '$2.500' },
+                            { name: 'A caballo', price: '$2.500' },
+                        ],
+                    },
+                    {
+                        name: 'Sándwich de Mila Simple',
+                        price: '$3.200',
+                        description: 'Con lechuga y tomate',
+                    },
+                    {
+                        name: 'Sándwich de Mila Completo',
+                        price: '$3.800',
+                        description: 'Con jamón, queso, huevo y vegetales',
+                    },
+                    {
+                        name: 'Sándwich de Mila con Queso',
+                        price: '$3.500',
+                        description: 'Con doble queso cheddar',
+                    },
+                    {
+                        name: 'Sándwich de Mila BBQ',
+                        price: '$3.600',
+                        description: 'Con salsa barbacoa y aros de cebolla',
+                    },
+                    {
+                        name: 'Sándwich de Mila Napolitana',
+                        price: '$3.900',
+                        description: 'Con jamón, queso y salsa de tomate',
+                    },
+                ],
+            };
+
+            document.addEventListener('DOMContentLoaded', function () {
+                const contentSections =
+                    document.querySelectorAll('.content-section');
+                const logoHome = document.getElementById('logoHome');
+                const menuCards = document.querySelectorAll('.menu-card');
+                const backToCategoriesBtn =
+                    document.getElementById('backToCategories');
+                const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+                function toggleScrollTopButton() {
+                    if (window.scrollY > 300) {
+                        scrollTopBtn.classList.add('visible');
+                    } else {
+                        scrollTopBtn.classList.remove('visible');
+                    }
+                }
+
+                function scrollToTop() {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+
+                window.addEventListener('scroll', toggleScrollTopButton);
+                scrollTopBtn.addEventListener('click', scrollToTop);
+
+                function showSection(sectionId) {
+                    contentSections.forEach((section) => {
+                        section.classList.remove('active');
+                    });
+                    document.getElementById(sectionId).classList.add('active');
+                    scrollToTop();
+                }
+
+                if (logoHome) {
+                    logoHome.addEventListener('click', function () {
+                        showSection('categorias');
+                    });
+                }
+
+                menuCards.forEach((card) => {
+                    card.addEventListener('click', function () {
+                        const category = this.dataset.category;
+                        if (category) {
+                            showCategoryItems(category);
+                        }
+                    });
+
+                    card.addEventListener('touchstart', function () {
+                        this.style.transform = 'translateY(-3px)';
+                    });
+
+                    card.addEventListener('touchend', function () {
+                        setTimeout(() => {
+                            this.style.transform = '';
+                        }, 200);
+                    });
+                });
+
+                if (backToCategoriesBtn) {
+                    backToCategoriesBtn.addEventListener('click', function () {
+                        showSection('categorias');
+                    });
+                }
+
+                function showCategoryItems(categoryKey) {
+                    const categoryTitle =
+                        document.getElementById('categoryTitle');
+                    const menuItemsList =
+                        document.getElementById('menuItemsList');
+
+                    const categoryNames = {
+                        entradas: 'ENTRADAS',
+                        carnes: 'CARNES',
+                        milanesas: 'MILANESAS',
+                        guarniciones: 'GUARNICIONES',
+                        ensaladas: 'ENSALADAS',
+                        pastas: 'PASTAS',
+                        tablas: 'TABLAS',
+                        wraps: 'WRAPS',
+                        pizzas: 'PIZZAS',
+                        burgers: 'BURGERS',
+                        lomos: 'LOMOS',
+                        'sandwich-mila': 'SÁNDWICH DE MILA',
+                    };
+
+                    categoryTitle.textContent =
+                        categoryNames[categoryKey] || categoryKey.toUpperCase();
+                    menuItemsList.innerHTML = '';
+
+                    const items = menuItems[categoryKey] || [];
+
+                    if (items.length > 0) {
+                        items.forEach((item) => {
+                            const itemElement = document.createElement('div');
+                            itemElement.className = 'menu-item';
+
+                            let itemHTML = `
+                            <div class="menu-item-header">
+                                <div class="item-name">${item.name}</div>
+                                <div class="item-price">${item.price}</div>
+                            </div>`;
+
+                            if (item.options) {
+                                itemHTML += `<div class="options-container">`;
+                                item.options.forEach((option) => {
+                                    itemHTML += `<div class="option-tag">
+                                    <i class="fas ${option.icon}"></i>
+                                    <span>${option.text}</span>
+                                </div>`;
+                                });
+                                itemHTML += `</div>`;
+                            }
+
+                            itemHTML += `<div class="item-description">${item.description}</div>`;
+
+                            if (item.priceBreakdown) {
+                                itemHTML += `<div class="price-breakdown">`;
+                                item.priceBreakdown.forEach((priceItem) => {
+                                    itemHTML += `<div>${priceItem.size}</div>
+                                            <div>${priceItem.price}</div>`;
+                                });
+                                itemHTML += `</div>`;
+                            }
+
+                            if (
+                                item.addOns &&
+                                categoryKey === 'sandwich-mila'
+                            ) {
+                                itemHTML += `<div class="add-ons-section">
+                                <div class="add-ons-title">Agregados opcionales:</div>
+                                <div class="price-breakdown">`;
+
+                                item.addOns.forEach((addOn) => {
+                                    itemHTML += `<div>${addOn.name}</div>
+                                            <div>${addOn.price}</div>`;
+                                });
+
+                                itemHTML += `</div></div>`;
+                            }
+
+                            itemElement.innerHTML = itemHTML;
+                            menuItemsList.appendChild(itemElement);
+                        });
+                    } else {
+                        menuItemsList.innerHTML = `
+                        <div class="menu-item">
+                            <div class="item-name">Próximamente</div>
+                            <div class="item-description">Estamos trabajando en el menú de esta categoría. ¡Volvé pronto!</div>
+                        </div>`;
+                    }
+
+                    showSection('items-categoria');
+                }
+
+                const categoryMapping = {
+                    ENTRADAS: 'entradas',
+                    CARNES: 'carnes',
+                    MILANESAS: 'milanesas',
+                    GUARNICIONES: 'guarniciones',
+                    ENSALADAS: 'ensaladas',
+                    PASTAS: 'pastas',
+                    TABLAS: 'tablas',
+                    WRAPS: 'wraps',
+                    PIZZAS: 'pizzas',
+                    BURGERS: 'burgers',
+                    LOMOS: 'lomos',
+                    'SÁNDWICH DE MILA': 'sandwich-mila',
+                };
+
+                menuCards.forEach((card) => {
+                    const title = card
+                        .querySelector('.title')
+                        .textContent.trim();
+                    const categoryKey = categoryMapping[title];
+                    if (categoryKey) {
+                        card.dataset.category = categoryKey;
+                    }
+                });
+
+                toggleScrollTopButton();
+            });
+        </script>
+    </body>
+</html>
